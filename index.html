@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sandesh Govekar — Full-Stack Developer specializing in PHP, Symfony, Laravel, React.js and REST APIs.">
+  <title>Sandesh Govekar | Full-Stack Developer</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#152238;--text:#eef4ff;--muted:#aab8cc;--accent:#66d9c3;--line:#263750;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(135deg,#0b1220 0%,#101d31 55%,#0b1220 100%);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:20px}
+    .brand{font-weight:800;letter-spacing:.3px;color:var(--text)} .brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+    .navlinks a{color:var(--muted)} .navlinks a:hover{color:var(--accent)}
+    .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:42px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:1.8px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.06;letter-spacing:-2px;margin:15px 0 18px}
+    h1 span{color:var(--accent)} .lead{font-size:1.13rem;color:var(--muted);max-width:680px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--accent);background:var(--accent);color:#07131d}
+    .btn.secondary{background:transparent;color:var(--text);border-color:#496078}
+    .profile-card{background:linear-gradient(145deg,#172740,#101a2a);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 24px 70px #0005}
+    .monogram{width:76px;height:76px;border-radius:20px;background:linear-gradient(135deg,#66d9c3,#7ca9ff);display:grid;place-items:center;color:#081522;font-size:1.7rem;font-weight:900;margin-bottom:20px}
+    .profile-card h2{margin:0 0 4px;font-size:1.35rem}.profile-card p{color:var(--muted);margin:0}
+    .profile-contact{display:grid;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+    .profile-contact a{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.92rem;overflow-wrap:anywhere}
+    .profile-contact a:hover{color:var(--accent)}.profile-contact span{color:var(--accent);width:18px;text-align:center;font-weight:800}
+    .quickfacts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .fact{background:#0c1727;border:1px solid var(--line);padding:13px;border-radius:12px}
+    .fact strong{display:block;color:var(--accent);font-size:1.1rem}.fact small{color:var(--muted)}
+    section{padding:58px 0;border-top:1px solid var(--line)}
+    .section-head{margin-bottom:26px}.section-head h2{font-size:2rem;letter-spacing:-.6px;margin:0 0 6px}.section-head p{margin:0;color:var(--muted)}
+    .about{max-width:850px;color:var(--muted);font-size:1.05rem}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .card{background:rgba(17,28,46,.88);border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+    .tag{font-size:.86rem;padding:7px 11px;border-radius:999px;background:#172941;border:1px solid #2a405c;color:#dce9fa}
+    .timeline{display:grid;gap:14px}
+    .job{display:grid;grid-template-columns:190px 1fr;gap:22px}
+    .date{color:var(--accent);font-weight:700;font-size:.92rem}.job h3{margin:0 0 3px}.job .company{color:var(--muted);margin-bottom:8px}.job p{color:var(--muted);margin:0}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .contact-details{display:grid;gap:10px;margin-top:18px;color:var(--muted)}
+    .contact-details a{color:var(--accent);overflow-wrap:anywhere}
+    footer{padding:28px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 48px}.grid{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}.navlinks{gap:12px;font-size:.82rem}nav{align-items:flex-start;padding:15px 0;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">SG<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></header>
+
+<main id="home" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Open to opportunities · Immediate joiner</div>
+      <h1>Building reliable<br><span>web experiences.</span></h1>
+      <p class="lead">I'm Sandesh Govekar, a Full-Stack Developer with 9+ years of experience building web applications, backend services and REST APIs. My core strengths are PHP, Symfony, Laravel and CodeIgniter, complemented by React.js and modern JavaScript.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:sandesh501@gmail.com?subject=Full-Stack%20Developer%20Opportunity">Contact me</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/sandesh-govekar-3a20b081/" target="_blank" rel="noopener">LinkedIn profile</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="monogram">SG</div>
+      <h2>Sandesh Govekar</h2>
+      <p>Full-Stack Developer · PHP / React</p>
+      <div class="profile-contact">
+        <a href="mailto:sandesh501@gmail.com"><span>✉</span> sandesh501@gmail.com</a>
+        <a href="tel:+919834684490"><span>☎</span> +91 98346 84490</a>
+        <a href="https://www.linkedin.com/in/sandesh-govekar-3a20b081/" target="_blank" rel="noopener"><span>↗</span> LinkedIn profile</a>
+      </div>
+      <div class="quickfacts">
+        <div class="fact"><strong>9+ years</strong><small>Development experience</small></div>
+        <div class="fact"><strong>PHP-first</strong><small>Backend specialization</small></div>
+        <div class="fact"><strong>Full-stack</strong><small>Backend + frontend</small></div>
+        <div class="fact"><strong>Open</strong><small>Remote / relocation</small></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="section-head"><h2>About me</h2><p>Practical engineering, maintainable code and business-focused solutions.</p></div>
+    <p class="about">I have worked across healthcare, health insurance, education, travel and HR-related platforms. My experience includes developing and maintaining web applications, designing and integrating REST APIs, working with relational and NoSQL databases, implementing role-based access and multi-organization workflows, and collaborating with teams using Agile practices. I enjoy understanding real business problems and translating them into dependable software.</p>
+  </section>
+
+  <section id="skills">
+    <div class="section-head"><h2>Technical skills</h2><p>Technologies and tools I have worked with.</p></div>
+    <div class="grid">
+      <div class="card"><h3>Backend development</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Symfony</span><span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">Node.js</span><span class="tag">Python (Basic)</span></div></div>
+      <div class="card"><h3>Frontend development</h3><div class="tags"><span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">AJAX</span></div></div>
+      <div class="card"><h3>Databases & APIs</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">DynamoDB</span><span class="tag">REST APIs</span><span class="tag">Third-party integrations</span></div></div>
+      <div class="card"><h3>Tools & practices</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">CI/CD</span><span class="tag">AWS</span><span class="tag">Jira</span><span class="tag">Agile / Scrum</span><span class="tag">AI coding tools</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head"><h2>Selected project experience</h2><p>Examples of platforms and features I have contributed to.</p></div>
+    <div class="grid">
+      <article class="card"><h3>Health insurance platform — Cirrus</h3><p>Worked on a multi-organization application with role-based access, member registration, lead assignment, product enrollment, onboarding workflows, reporting, commission and billing configuration.</p><div class="tags"><span class="tag">PHP</span><span class="tag">Symfony</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span></div></article>
+      <article class="card"><h3>Hospital management portal</h3><p>Contributed to a hospital portal involving visitor and smart-badge lifecycle workflows and appointment-related functionality, using Symfony and CQRS patterns.</p><div class="tags"><span class="tag">Symfony</span><span class="tag">CQRS</span><span class="tag">MySQL</span></div></article>
+      <article class="card"><h3>HR management / internal job portal</h3><p>Worked on HR and internal job posting functionality, supporting application workflows and database-backed features.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span></div></article>
+      <article class="card"><h3>Travel technology platforms</h3><p>Developed travel-domain applications and integrated flight and hotel services through REST and SOAP APIs.</p><div class="tags"><span class="tag">CodeIgniter</span><span class="tag">PHP</span><span class="tag">REST</span><span class="tag">SOAP</span></div></article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head"><h2>Professional experience</h2><p>Selected career history.</p></div>
+    <div class="timeline">
+      <div class="card job"><div class="date">Sep 2025 – Jan 2026</div><div><h3>Senior Software Engineer (PHP)</h3><div class="company">NationsBenefits · Hyderabad</div><p>Worked on the Cirrus health insurance platform, including organization-aware workflows, access control, onboarding, reporting and configuration features.</p></div></div>
+      <div class="card job"><div class="date">Mar 2025 – Jun 2025</div><div><h3>Senior Software Engineer (Contract)</h3><div class="company">Tietoevry Evry India</div><p>Contributed to a hospital management portal using Symfony, CQRS and MySQL; also supported knowledge transfer to junior developers.</p></div></div>
+      <div class="card job"><div class="date">Dec 2024 – Jan 2025</div><div><h3>PHP / Laravel Developer</h3><div class="company">CorroHealth</div><p>Worked on HR management and internal job posting functionality using Laravel and MySQL.</p></div></div>
+      <div class="card job"><div class="date">Mar 2024 – Sep 2024</div><div><h3>PHP / Symfony Developer</h3><div class="company">QS</div><p>Contributed to the MoveON platform using Symfony.</p></div></div>
+      <div class="card job"><div class="date">Jun 2021 – Nov 2023</div><div><h3>PHP Developer</h3><div class="company">Celestial</div><p>Worked on TestRail-related application development using CodeIgniter.</p></div></div>
+      <div class="card job"><div class="date">May 2017 – Jun 2021</div><div><h3>PHP Developer</h3><div class="company">Provab</div><p>Built and maintained travel applications and integrated flight and hotel services using REST and SOAP APIs.</p></div></div>
+      <div class="card job"><div class="date">May 2015 – May 2017</div><div><h3>PHP Developer</h3><div class="company">Tibil</div><p>Worked on web application projects across multiple business domains.</p></div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <div><div class="section-head"><h2>Let's connect</h2><p>I'm open to Full-Stack Developer and Senior PHP Developer opportunities.</p></div>
+      <p style="color:var(--muted)">For opportunities, collaboration or a conversation about my experience, please get in touch.</p>
+      <div class="contact-details">
+        <div>Email: <a href="mailto:sandesh501@gmail.com">sandesh501@gmail.com</a></div>
+        <div>Phone: <a href="tel:+919834684490">+91 98346 84490</a></div>
+        <div>LinkedIn: <a href="https://www.linkedin.com/in/sandesh-govekar-3a20b081/" target="_blank" rel="noopener">linkedin.com/in/sandesh-govekar-3a20b081/</a></div>
+      </div></div>
+      <div class="actions">
+        <a class="btn" href="mailto:sandesh501@gmail.com">Email me</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/sandesh-govekar-3a20b081/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Sandesh Govekar · Built with HTML and CSS · Hosted on GitHub Pages</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
